@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-local-memory"
+version = "0.1.0"
+description = "Per-user long-term memory for LLM agents, stored in your own database."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["python-dotenv>=1.0"]
+
+[project.optional-dependencies]
+claude = ["anthropic>=0.40"]
+postgres = ["psycopg[binary]>=3.2"]
+jev = ["httpx>=0.27"]
+ollama = ["httpx>=0.27"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+llm_local_memory = ["instructions/*.md", "db_connector/postgres/*.sql"]

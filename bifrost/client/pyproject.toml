@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bifrost-client"
+version = "0.1.0"
+description = "Anthropic client pointed at a Bifrost gateway, configured from .env."
+requires-python = ">=3.10"
+dependencies = ["anthropic>=0.40", "python-dotenv>=1.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

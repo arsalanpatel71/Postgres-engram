@@ -1,0 +1,26 @@
+# Secrets: keep real keys out of git. Only the .example templates are committed.
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Bifrost gateway: Node deps and its local databases (they hold request logs and keys)
+node_modules/
+bifrost/data/*.db
+bifrost/data/*.db-*
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/

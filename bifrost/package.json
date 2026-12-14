@@ -1,0 +1,8 @@
+{
+  "name": "bifrost-gateway",
+  "private": true,
+  "description": "Local Bifrost LLM gateway for the memory project. Run with: npm start",
+  "scripts": {
+    "start": "sh start.sh"
+  }
+}
